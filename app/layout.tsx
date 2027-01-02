@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     siteName: studio.name,
     title: studio.name,
     description: `${studio.tagline} ${studio.description}`,
-    images: [{ url: "/images/residence-01/10-1280.webp", width: 1280, height: 720, alt: "Dining room, Residence 01" }],
+    images: [{ url: "/images/residence-01/10-1280.webp", width: 1280, height: 720, alt: "Dining room, Hindola Niwas" }],
   },
   twitter: { card: "summary_large_image" },
 };

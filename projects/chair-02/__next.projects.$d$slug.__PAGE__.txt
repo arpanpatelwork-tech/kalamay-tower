@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+3:"/_next/static/chunks/16jaq0ud_bj8m.js"
+4:"/_next/static/chunks/105foydj2u1j9.js"
+5:"/_next/static/chunks/2ody8ci83y-s1.js"
+6:I[45850,["$3","$4","$5"],"Shell"]
+7:I[39756,["$3","$4","$5"],"default"]
+8:I[37457,["$3","$4","$5"],"default"]
+9:I[18687,["$3","$4","$5"],"TLink"]
+12:"/_next/static/chunks/0z-tkdgtja_4n.js"
+13:I[20055,["$3","$4","$5","$12"],"ProjectView"]
+14:I[97367,["$3","$4","$5"],"OutletBoundary"]
+15:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$3","$4","$5"],"$18"]
+1a:"MetadataBoundary"
+1b:I[97367,["$3","$4","$5"],"$1a"]
+1c:I[27201,["$3","$4","$5"],"IconMark"]
+:HL["/_next/static/chunks/2lxkehu0g2_ym.css","style"]
+2:["$","style",null,{"children":".stop{position:static!important;opacity:1!important;transform:none!important;padding:4rem 1rem}.journey{position:static!important}"}]
+b:X
+e:X
+e:C
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L13",null,{"project":{"slug":"chair-02","name":"Chair 02","category":"Furniture","kind":"Furniture","headline":"A curve you can lean into.","intro":"The back and arms are one continuous bow, carried on splayed timber legs with thin brass rods between them.","cover":"chair-02/angle","sky":"#eda593","palette":["#6b4a35","#6d7a73","#c6afaa","#7c979c","#c88a55","#1d1b1a","#e6e3df"],"chapters":[],"views":[{"id":"chair-02/front","label":"Front","alt":"Chair 02 from the front"},{"id":"chair-02/angle","label":"Three-quarter","alt":"Chair 02 from a three-quarter angle"},{"id":"chair-02/side","label":"Side","alt":"Chair 02 from the side"}]}}],[["$","script","script-0",{"src":"/_next/static/chunks/0z-tkdgtja_4n.js","async":true}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":"$@17","v":null,"s":"$b"}}]]
+f:[["children",{"s":{"n":"slug","t":"d","k":"chair-02","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@10","v":"$e","s":"$b"},"c":"$Q11"}]]
+c:[["children",{"s":"projects","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2lxkehu0g2_ym.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/16jaq0ud_bj8m.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/105foydj2u1j9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/2ody8ci83y-s1.js","async":true}]],["$","html",null,{"lang":"en","data-scroll-behavior":"smooth","className":"oS1igW_variable GQP5ta_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","noscript",null,{"children":"$2"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"ProfessionalService\",\"name\":\"Kalamay Design Studio\",\"description\":\"An architecture, interior and exterior design studio in Palanpur, Gujarat.\",\"email\":\"info@kalamaystudio.com\",\"telephone\":\"+917046341436\",\"hasMap\":\"https://maps.app.goo.gl/edYgoX347rfwHBsS8\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"G4, Shiv Plaza, Ahmedabad Highway\",\"addressLocality\":\"Palanpur\",\"addressRegion\":\"Gujarat\",\"postalCode\":\"385001\",\"addressCountry\":\"IN\"}}"}}]]}],["$","body",null,{"children":["$","$L6",null,{"children":["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}],"notFound":[["$","div",null,{"className":"missing","children":[["$","h1",null,{"children":"No room here"}],["$","p",null,{"children":"This page does not exist, or it has moved."}],["$","$L9",null,{"href":"/projects","className":"pill","children":"See the projects"}]]}],[]]}]}]}]]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ef4f2a"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Chair 02 | Kalamay Design Studio"}],["$","meta","1",{"name":"description","content":"A curve you can lean into. The back and arms are one continuous bow, carried on splayed timber legs with thin brass rods between them."}],["$","meta","2",{"property":"og:title","content":"Chair 02"}],["$","meta","3",{"property":"og:description","content":"A curve you can lean into."}],["$","meta","4",{"property":"og:image","content":"http://localhost:3000/images/chair-02/angle-1280.webp"}],["$","meta","5",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","6",{"name":"twitter:title","content":"Chair 02"}],["$","meta","7",{"name":"twitter:description","content":"A curve you can lean into."}],["$","meta","8",{"name":"twitter:image","content":"http://localhost:3000/images/chair-02/angle-1280.webp"}],["$","link","9",{"rel":"icon","href":"/icon.svg?icon.0mwn3c1-xyuop.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1c","10",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1d","v":null,"s":"$b"}},"u":"$@1e","b":"nJLuu9_ERlfnPSrJDBEsX"}
+16:null
+b:300
+1e:true
+b:C
+10:"$undefined"
+d:"$undefined"
+a:"$undefined"
+1d:"$undefined"
+17:"$undefined"

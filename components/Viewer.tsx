@@ -56,7 +56,7 @@ export function Viewer({ list, id, from, onClose, linked }: Props) {
         <button type="button" className="pill" onClick={() => step(1)}>
           Next
         </button>
-        {linked && (
+        {linked && project.slug && (
           <TLink href={`/projects/${project.slug}`} className="pill" onClick={() => dialog.current?.close()}>
             See the project
           </TLink>

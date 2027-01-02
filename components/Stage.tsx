@@ -2,7 +2,7 @@
 
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import type { Scene, Tower } from "@/lib/tower/engine";
-import { findShot, shotsOf, type Shot } from "@/data/projects";
+import { findShot, siblings, type Shot } from "@/data/projects";
 import { Viewer, type Opened } from "./Viewer";
 
 type Stage = {
@@ -36,10 +36,10 @@ export function StageProvider({ children }: { children: React.ReactNode }) {
       try {
         engine.current = new Tower(canvas.current!, room.current!, [...room.current!.children] as [HTMLElement, HTMLElement], tag.current!, {
           stop: (stop, settled) => setAt((a) => ({ ...a, stop, settled })),
-          open: (id, from) => setOpened({ list: shotsOf(findShot(id).project), id, from, onClose: () => engine.current?.close() }),
+          open: (id, from) => setOpened({ list: siblings(id), id, from, onClose: () => engine.current?.close() }),
           label: (id) => findShot(id).project.name,
           second: (id) => {
-            const list = shotsOf(findShot(id).project);
+            const list = siblings(id);
             const i = list.findIndex((s) => s.id === id);
             return (list[i + 1] ?? list[i - 1]).id;
           },

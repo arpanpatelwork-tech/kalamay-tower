@@ -5,7 +5,8 @@
 import sharp from "sharp";
 import { existsSync, readFileSync, writeFileSync, mkdirSync } from "node:fs";
 
-const ids = Object.keys(JSON.parse(readFileSync("data/images.json", "utf8")));
+// The tower holds the renders; site photographs have their own section on the Projects page.
+const ids = Object.keys(JSON.parse(readFileSync("data/images.json", "utf8"))).filter((id) => !id.startsWith("on-site/"));
 const TILE = 256;
 const COLS = 10;
 const rows = Math.ceil(ids.length / COLS);

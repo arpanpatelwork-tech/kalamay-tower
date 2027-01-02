@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { studio } from "@/data/studio";
 import { SKY, type Pose } from "@/lib/tower/pose";
-import { Calls, Footer } from "@/components/Chrome";
+import { Calls } from "@/components/Chrome";
 import { ContactForm } from "@/components/ContactForm";
 import { useScene } from "@/components/useScene";
 
@@ -56,7 +56,6 @@ export function ContactView() {
           />
         )}
       </section>
-      <Footer />
     </div>
   );
 }

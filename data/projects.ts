@@ -1,6 +1,6 @@
 /**
- * All portfolio content. Names are neutral because the supplied files carry no
- * project names: change `name`, add `location` or `year`, and the site follows.
+ * All portfolio content. The names of the two homes are working names: Hindola is a
+ * swing, Chandani is moonlight, Niwas is a home. Change `name` and `slug`, add `location` or `year`, and the site follows.
  * Image ids map to source/renders/<project>/<shot>.
  */
 export type Category = "Residential" | "Workplace" | "Furniture";
@@ -36,8 +36,8 @@ const of = (...l: [string, string][]) => shots("office-shiv-plaza", l);
 
 export const projects: Project[] = [
   {
-    slug: "residence-01",
-    name: "Residence 01",
+    slug: "hindola-niwas",
+    name: "Hindola Niwas",
     category: "Residential",
     kind: "Residential interior",
     headline: "A house arranged around a swing.",
@@ -140,8 +140,8 @@ export const projects: Project[] = [
     ],
   },
   {
-    slug: "residence-02",
-    name: "Residence 02",
+    slug: "chandani-niwas",
+    name: "Chandani Niwas",
     category: "Residential",
     kind: "Residential interior",
     headline: "One timber line, from the stair to the last bedroom.",
@@ -303,7 +303,24 @@ export const projects: Project[] = [
   },
 ];
 
-export const categories: Category[] = ["Residential", "Workplace", "Furniture"];
+/** The filters on the Projects page. Furniture shows only under its own filter, not under All. */
+export const categories: Category[] = ["Residential", "Furniture"];
+export const inAll = (p: Project) => p.category !== "Furniture";
+
+/** Folder of a project in source/renders, which is also how its windows are found in the tower. */
+export const folder = (p: Project) => p.cover.split("/")[0];
+
+/** Photographs of built work, shown as the On-site section of the Projects page. */
+export const onSite: Shot[] = shots("on-site", [
+  ["01", "House with sage green trim, a tiled porch roof, a black steel stair and solar panels on the roof"],
+  ["02", "House front with terracotta jali panels, timber pergolas and a glass balcony"],
+  ["03", "The same house from the corner, with a slatted timber gate"],
+  ["04", "Entrance porch with a slatted timber ceiling, a black stone step and patterned paving"],
+  ["05", "Bedroom wardrobe in white with two black glass display doors and a cove light"],
+  ["06", "White wardrobe with dark glass doors beside an upholstered bed"],
+  ["07", "Study corner with curved white shelves above a floating desk"],
+  ["08", "Room with an arched, black-barred glass panel in the door and a low television unit"],
+]);
 
 export const getProject = (slug: string) => projects.find((p) => p.slug === slug);
 
@@ -318,5 +335,11 @@ export const shotCount = (p: Project) => (p.views?.length ?? 0) + p.chapters.red
 /** Every render of a project, in the order of its page. */
 export const shotsOf = (p: Project): Shot[] => [...(p.views ?? []), ...p.chapters.flatMap((c) => c.shots)];
 
-const byId = new Map(projects.flatMap((p) => shotsOf(p).map((s) => [s.id, { shot: s, project: p }] as const)));
+type Source = { name: string; slug?: string };
+const byId = new Map<string, { shot: Shot; project: Source }>([
+  ...projects.flatMap((p) => shotsOf(p).map((s) => [s.id, { shot: s, project: p as Source }] as const)),
+  ...onSite.map((s) => [s.id, { shot: s, project: { name: "On-site" } }] as const),
+]);
+/** All renders of the project that a tower window belongs to. */
+export const siblings = (id: string) => shotsOf(projects.find((p) => id.startsWith(`${folder(p)}/`))!);
 export const findShot = (id: string) => byId.get(id)!;
